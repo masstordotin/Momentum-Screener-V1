@@ -252,13 +252,27 @@ def collect_nifty500_eod(
     run_dir = _resolve_run_dir(output_dir, append_to_latest_run)
 
     print("Fetching official NIFTY 500 stock list from NSE...")
-    stock_list_csv = client.get_nifty500_stock_list_csv()
+    stock_list_source = "NSE official CSV"
+    try:
+        stock_list_csv = client.get_nifty500_stock_list_csv()
+    except NSEClientError as exc:
+        # NSE commonly blocks GitHub-hosted runner IPs. For bhavcopy runs, use
+        # the last successfully collected constituent list already committed
+        # with the raw data so an edge block does not stop the entire update.
+        cached_stock_list = _find_cached_stock_list(output_dir)
+        if cached_stock_list is None:
+            raise
+        stock_list_csv = cached_stock_list.read_text(encoding="utf-8-sig")
+        extract_symbols_from_csv(stock_list_csv)  # Reject stale/corrupt formats.
+        stock_list_source = f"cached NSE CSV: {cached_stock_list}"
+        print(f"NSE blocked the stock-list request ({exc}). Using {stock_list_source}")
+
     save_raw_text(stock_list_csv, run_dir / "nifty500_stock_list.csv")
 
     symbols = extract_symbols_from_csv(stock_list_csv)
     save_raw_json(
         {
-            "source": "NSE official API",
+            "source": stock_list_source,
             "index": "NIFTY 500",
             "from_date": from_date,
             "to_date": to_date,
@@ -360,6 +374,26 @@ def collect_nifty500_eod(
         )
 
     print(f"Raw NSE data saved to: {run_dir}")
+
+
+def _find_cached_stock_list(output_dir: Path) -> Path | None:
+    """Find the newest valid NIFTY 500 list from an earlier raw-data run."""
+
+    base_dir = output_dir / "nifty500_eod"
+    if not base_dir.is_dir():
+        return None
+
+    for run_dir in sorted(base_dir.iterdir(), reverse=True):
+        candidate = run_dir / "nifty500_stock_list.csv"
+        if not run_dir.is_dir() or not candidate.is_file():
+            continue
+        try:
+            payload = candidate.read_text(encoding="utf-8-sig")
+            if extract_symbols_from_csv(payload):
+                return candidate
+        except (OSError, UnicodeError, csv.Error, NSEClientError):
+            continue
+    return None
 
 
 def _resolve_run_dir(output_dir: Path, append_to_latest_run: bool) -> Path:
