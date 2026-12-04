@@ -1,80 +1,59 @@
 {
-  "row_count": 2,
+  "row_count": 1,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 183452,
+      "rows": 184937,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 54614,
-      "symbols": 150
+      "rows": 54716,
+      "symbols": 149
     },
     {
       "step": "RSI Filter",
-      "rows": 32729,
-      "symbols": 90
+      "rows": 18950,
+      "symbols": 52
     },
     {
       "step": "Volume Filter",
-      "rows": 4695,
-      "symbols": 13
+      "rows": 3226,
+      "symbols": 9
     },
     {
       "step": "HH-HL Filter",
-      "rows": 746,
-      "symbols": 2
+      "rows": 376,
+      "symbols": 1
     },
     {
       "step": "Momentum Ranking",
-      "rows": 2,
-      "symbols": 2
+      "rows": 1,
+      "symbols": 1
     }
   ],
   "results": [
     {
-      "symbol": "AEGISVOPAK",
-      "date": "2026-12-01",
-      "high": 303.0,
-      "low": 286.55,
-      "close": 301.15,
-      "volume": 1422163,
-      "ema50": 272.4031890896145,
-      "ema200": 257.3513829865588,
-      "rsi": 66.16244402518004,
-      "return_1m": 36.297804933242816,
-      "return_3m": 11.578362356428308,
-      "return_6m": 56.13334715885523,
-      "avg_volume_30": 756391.5333333333,
-      "volume_expansion": 1.880194234502713,
-      "momentum": 33.18640855711915,
-      "momentum_zscore": 1.0,
+      "symbol": "STARHEALTH",
+      "date": "2026-12-04",
+      "high": 595.0,
+      "low": 559.7,
+      "close": 589.0,
+      "volume": 849138,
+      "ema50": 558.9610355051777,
+      "ema200": 538.1226857045181,
+      "rsi": 62.24941774361585,
+      "return_1m": 11.027332704995295,
+      "return_3m": 4.627409183764097,
+      "return_6m": 11.12159230261298,
+      "avg_volume_30": 442707.26666666666,
+      "volume_expansion": 1.9180575155079904,
+      "momentum": 8.04232621717348,
+      "momentum_zscore": 0.0,
       "momentum_score": 100.0,
       "momentum_percentile": 100.0,
       "rank": 1
-    },
-    {
-      "symbol": "WOCKPHARMA",
-      "date": "2026-12-01",
-      "high": 2465.0,
-      "low": 2305.1,
-      "close": 2445.2,
-      "volume": 3000411,
-      "ema50": 2055.1389334369296,
-      "ema200": 1846.5920171105672,
-      "rsi": 74.93767267215999,
-      "return_1m": 28.620272473830944,
-      "return_3m": 23.676091244752406,
-      "return_6m": 20.37018804765185,
-      "avg_volume_30": 736343.7333333333,
-      "volume_expansion": 4.074742357645288,
-      "momentum": 20.974957087252655,
-      "momentum_zscore": -1.0,
-      "momentum_score": 0.0,
-      "momentum_percentile": 50.0,
-      "rank": 2
     }
   ]
 }
