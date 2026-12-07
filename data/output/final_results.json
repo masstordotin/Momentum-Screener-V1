@@ -1,59 +1,122 @@
 {
-  "row_count": 1,
+  "row_count": 4,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 184937,
+      "rows": 185433,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 54716,
-      "symbols": 149
+      "rows": 55800,
+      "symbols": 151
     },
     {
       "step": "RSI Filter",
-      "rows": 18950,
-      "symbols": 52
+      "rows": 31420,
+      "symbols": 85
     },
     {
       "step": "Volume Filter",
-      "rows": 3226,
-      "symbols": 9
+      "rows": 5609,
+      "symbols": 15
     },
     {
       "step": "HH-HL Filter",
-      "rows": 376,
-      "symbols": 1
+      "rows": 1508,
+      "symbols": 4
     },
     {
       "step": "Momentum Ranking",
-      "rows": 1,
-      "symbols": 1
+      "rows": 4,
+      "symbols": 4
     }
   ],
   "results": [
     {
-      "symbol": "STARHEALTH",
-      "date": "2026-12-04",
-      "high": 595.0,
-      "low": 559.7,
-      "close": 589.0,
-      "volume": 849138,
-      "ema50": 558.9610355051777,
-      "ema200": 538.1226857045181,
-      "rsi": 62.24941774361585,
-      "return_1m": 11.027332704995295,
-      "return_3m": 4.627409183764097,
-      "return_6m": 11.12159230261298,
-      "avg_volume_30": 442707.26666666666,
-      "volume_expansion": 1.9180575155079904,
-      "momentum": 8.04232621717348,
-      "momentum_zscore": 0.0,
+      "symbol": "AEGISVOPAK",
+      "date": "2026-12-07",
+      "high": 317.9,
+      "low": 301.3,
+      "close": 307.05,
+      "volume": 1464606,
+      "ema50": 276.96431186109606,
+      "ema200": 259.1492371711556,
+      "rsi": 68.0198778914284,
+      "return_1m": 29.75954021045515,
+      "return_3m": 7.042008018127932,
+      "return_6m": 61.44381933855618,
+      "avg_volume_30": 783235.2,
+      "volume_expansion": 1.8699440474585411,
+      "momentum": 32.642038182951886,
+      "momentum_zscore": 1.2012583567659918,
       "momentum_score": 100.0,
       "momentum_percentile": 100.0,
       "rank": 1
+    },
+    {
+      "symbol": "WOCKPHARMA",
+      "date": "2026-12-07",
+      "high": 2596.0,
+      "low": 2406.0,
+      "close": 2502.1,
+      "volume": 5116979,
+      "ema50": 2109.064658805577,
+      "ema200": 1869.0128334542565,
+      "rsi": 73.74514979058361,
+      "return_1m": 25.752626024023705,
+      "return_3m": 28.27335178919308,
+      "return_6m": 20.705292102851057,
+      "avg_volume_30": 837851.7333333333,
+      "volume_expansion": 6.107260743666979,
+      "momentum": 21.914647582703086,
+      "momentum_zscore": 0.19861064032732065,
+      "momentum_score": 63.90806609307925,
+      "momentum_percentile": 75.0,
+      "rank": 2
+    },
+    {
+      "symbol": "BANKINDIA",
+      "date": "2026-12-07",
+      "high": 175.33,
+      "low": 167.8,
+      "close": 175.29,
+      "volume": 23101666,
+      "ema50": 149.56654162909263,
+      "ema200": 143.5034059784428,
+      "rsi": 74.99694872152185,
+      "return_1m": 26.107913669064757,
+      "return_3m": 20.88965517241379,
+      "return_6m": 25.485002505547996,
+      "avg_volume_30": 12096799.8,
+      "volume_expansion": 1.9097336801424123,
+      "momentum": 21.682480287756288,
+      "momentum_zscore": 0.1769108610627573,
+      "momentum_score": 63.126947275202504,
+      "momentum_percentile": 50.0,
+      "rank": 3
+    },
+    {
+      "symbol": "GRANULES",
+      "date": "2026-12-07",
+      "high": 845.6,
+      "low": 823.55,
+      "close": 838.2,
+      "volume": 3449690,
+      "ema50": 824.4694398611615,
+      "ema200": 769.7384436317299,
+      "rsi": 55.29110994149716,
+      "return_1m": 5.506954496821703,
+      "return_3m": -1.8328746266908724,
+      "return_6m": 5.920262841978907,
+      "avg_volume_30": 1484186.8666666667,
+      "volume_expansion": 2.32429627122874,
+      "momentum": 2.9196336481486416,
+      "momentum_zscore": -1.5767798581560697,
+      "momentum_score": 0.0,
+      "momentum_percentile": 25.0,
+      "rank": 4
     }
   ]
 }

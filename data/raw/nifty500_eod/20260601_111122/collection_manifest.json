@@ -1,9 +1,9 @@
 {
   "source": "NSE official CSV",
   "index": "NIFTY 500",
-  "from_date": "05-12-2025",
-  "to_date": "05-12-2026",
-  "symbol_count": 501,
+  "from_date": "08-12-2025",
+  "to_date": "08-12-2026",
+  "symbol_count": 500,
   "symbols": [
     "360ONE",
     "AADHARHFC",
@@ -207,7 +207,6 @@
     "HDFCBANK",
     "HDFCLIFE",
     "HEGAM",
-    "HEGRAPHITE",
     "HEROMOTOCO",
     "HEXT",
     "HFCL",
