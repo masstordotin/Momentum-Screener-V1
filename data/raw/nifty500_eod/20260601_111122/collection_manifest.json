@@ -1,8 +1,8 @@
 {
   "source": "NSE official CSV",
   "index": "NIFTY 500",
-  "from_date": "10-12-2025",
-  "to_date": "10-12-2026",
+  "from_date": "11-12-2025",
+  "to_date": "11-12-2026",
   "symbol_count": 500,
   "symbols": [
     "360ONE",
