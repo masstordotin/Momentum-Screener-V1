@@ -1,122 +1,80 @@
 {
-  "row_count": 4,
+  "row_count": 2,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 190889,
+      "rows": 191385,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 47421,
-      "symbols": 125
+      "rows": 47152,
+      "symbols": 124
     },
     {
       "step": "RSI Filter",
-      "rows": 15839,
-      "symbols": 42
+      "rows": 13797,
+      "symbols": 36
     },
     {
       "step": "Volume Filter",
-      "rows": 2659,
-      "symbols": 7
+      "rows": 3055,
+      "symbols": 8
     },
     {
       "step": "HH-HL Filter",
-      "rows": 1552,
-      "symbols": 4
+      "rows": 778,
+      "symbols": 2
     },
     {
       "step": "Momentum Ranking",
-      "rows": 4,
-      "symbols": 4
+      "rows": 2,
+      "symbols": 2
     }
   ],
   "results": [
     {
-      "symbol": "LAURUSLABS",
-      "date": "2026-12-22",
-      "high": 2860.0,
-      "low": 2711.6,
-      "close": 2860.0,
-      "volume": 6008537,
-      "ema50": 2445.4054057415133,
-      "ema200": 1851.3671901564185,
-      "rsi": 66.35930951711761,
-      "return_1m": 24.640460210930005,
-      "return_3m": 41.75960346964065,
-      "return_6m": 102.42055347158328,
-      "avg_volume_30": 2458362.1333333333,
-      "volume_expansion": 2.444122010557056,
-      "momentum": 58.42419447171151,
-      "momentum_zscore": 1.6388934752901099,
+      "symbol": "COHANCE",
+      "date": "2026-12-23",
+      "high": 612.9,
+      "low": 571.4,
+      "close": 600.2,
+      "volume": 3711108,
+      "ema50": 505.96021164320086,
+      "ema200": 490.77024836318105,
+      "rsi": 71.61912729765886,
+      "return_1m": 26.411120471777604,
+      "return_3m": 32.56764218663724,
+      "return_6m": 48.10610734114744,
+      "avg_volume_30": 2250051.2,
+      "volume_expansion": 1.6493438015988258,
+      "momentum": 34.29495968680567,
+      "momentum_zscore": 1.0,
       "momentum_score": 100.0,
       "momentum_percentile": 100.0,
       "rank": 1
     },
     {
       "symbol": "LTTS",
-      "date": "2026-12-22",
-      "high": 4739.4,
-      "low": 4458.1,
-      "close": 4709.8,
-      "volume": 308981,
-      "ema50": 4196.1318895315535,
-      "ema200": 3831.1693392556426,
-      "rsi": 69.16645875419076,
-      "return_1m": 15.365584813227184,
-      "return_3m": 42.41911097671607,
-      "return_6m": 41.38448607108551,
-      "avg_volume_30": 103062.06666666668,
-      "volume_expansion": 2.9980089667650107,
-      "momentum": 32.352644684094464,
-      "momentum_zscore": -0.11793173242692527,
-      "momentum_score": 34.13215473846648,
-      "momentum_percentile": 75.0,
-      "rank": 2
-    },
-    {
-      "symbol": "ACUTAAS",
-      "date": "2026-12-22",
-      "high": 4467.6,
-      "low": 4220.8,
-      "close": 4443.5,
-      "volume": 846708,
-      "ema50": 3948.774679480061,
-      "ema200": 3231.0172114907814,
-      "rsi": 70.09697409458292,
-      "return_1m": 15.912351636885358,
-      "return_3m": 29.71071605803195,
-      "return_6m": 36.73990645002463,
-      "avg_volume_30": 422765.8333333333,
-      "volume_expansion": 2.002782470201195,
-      "momentum": 26.79164772479651,
-      "momentum_zscore": -0.4926581954764158,
-      "momentum_score": 20.082706577587693,
-      "momentum_percentile": 50.0,
-      "rank": 3
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "date": "2026-12-22",
-      "high": 334.45,
-      "low": 324.2,
-      "close": 327.7,
-      "volume": 12045936,
-      "ema50": 297.1059538527079,
-      "ema200": 262.207758228359,
-      "rsi": 64.37579718497145,
-      "return_1m": 10.50413083796997,
-      "return_3m": 14.88168273444346,
-      "return_6m": 30.69314828108798,
-      "avg_volume_30": 3401029.0,
-      "volume_expansion": 3.541850422328066,
-      "momentum": 18.84259030036222,
-      "momentum_zscore": -1.0283035473867683,
+      "date": "2026-12-23",
+      "high": 4768.1,
+      "low": 4651.1,
+      "close": 4694.1,
+      "volume": 230175,
+      "ema50": 4215.660050726395,
+      "ema200": 3839.755713989418,
+      "rsi": 67.93790763911718,
+      "return_1m": 11.166106190498738,
+      "return_3m": 42.52186057809087,
+      "return_6m": 40.61769816068541,
+      "avg_volume_30": 112271.13333333332,
+      "volume_expansion": 2.050170806743437,
+      "momentum": 31.236858675801173,
+      "momentum_zscore": -1.0,
       "momentum_score": 0.0,
-      "momentum_percentile": 25.0,
-      "rank": 4
+      "momentum_percentile": 50.0,
+      "rank": 2
     }
   ]
 }
