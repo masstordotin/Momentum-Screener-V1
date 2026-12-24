@@ -1,80 +1,59 @@
 {
-  "row_count": 2,
+  "row_count": 1,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 191385,
+      "rows": 191881,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 47152,
-      "symbols": 124
+      "rows": 42591,
+      "symbols": 112
     },
     {
       "step": "RSI Filter",
-      "rows": 13797,
-      "symbols": 36
+      "rows": 14292,
+      "symbols": 37
     },
     {
       "step": "Volume Filter",
-      "rows": 3055,
-      "symbols": 8
+      "rows": 1501,
+      "symbols": 4
     },
     {
       "step": "HH-HL Filter",
-      "rows": 778,
-      "symbols": 2
+      "rows": 390,
+      "symbols": 1
     },
     {
       "step": "Momentum Ranking",
-      "rows": 2,
-      "symbols": 2
+      "rows": 1,
+      "symbols": 1
     }
   ],
   "results": [
     {
-      "symbol": "COHANCE",
-      "date": "2026-12-23",
-      "high": 612.9,
-      "low": 571.4,
-      "close": 600.2,
-      "volume": 3711108,
-      "ema50": 505.96021164320086,
-      "ema200": 490.77024836318105,
-      "rsi": 71.61912729765886,
-      "return_1m": 26.411120471777604,
-      "return_3m": 32.56764218663724,
-      "return_6m": 48.10610734114744,
-      "avg_volume_30": 2250051.2,
-      "volume_expansion": 1.6493438015988258,
-      "momentum": 34.29495968680567,
-      "momentum_zscore": 1.0,
+      "symbol": "ENGINERSIN",
+      "date": "2026-12-24",
+      "high": 342.8,
+      "low": 321.05,
+      "close": 333.65,
+      "volume": 16018617,
+      "ema50": 299.57873710125017,
+      "ema200": 263.5342524591284,
+      "rsi": 65.98708724155574,
+      "return_1m": 15.669960131738602,
+      "return_3m": 8.964728935336375,
+      "return_6m": 28.2085766984322,
+      "avg_volume_30": 3789767.566666667,
+      "volume_expansion": 4.226807242980697,
+      "momentum": 17.106841386321513,
+      "momentum_zscore": 0.0,
       "momentum_score": 100.0,
       "momentum_percentile": 100.0,
       "rank": 1
-    },
-    {
-      "symbol": "LTTS",
-      "date": "2026-12-23",
-      "high": 4768.1,
-      "low": 4651.1,
-      "close": 4694.1,
-      "volume": 230175,
-      "ema50": 4215.660050726395,
-      "ema200": 3839.755713989418,
-      "rsi": 67.93790763911718,
-      "return_1m": 11.166106190498738,
-      "return_3m": 42.52186057809087,
-      "return_6m": 40.61769816068541,
-      "avg_volume_30": 112271.13333333332,
-      "volume_expansion": 2.050170806743437,
-      "momentum": 31.236858675801173,
-      "momentum_zscore": -1.0,
-      "momentum_score": 0.0,
-      "momentum_percentile": 50.0,
-      "rank": 2
     }
   ]
 }
