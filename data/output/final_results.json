@@ -4,27 +4,27 @@
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 191881,
+      "rows": 192377,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 42591,
-      "symbols": 112
+      "rows": 48564,
+      "symbols": 127
     },
     {
       "step": "RSI Filter",
-      "rows": 14292,
-      "symbols": 37
+      "rows": 23281,
+      "symbols": 61
     },
     {
       "step": "Volume Filter",
-      "rows": 1501,
+      "rows": 1504,
       "symbols": 4
     },
     {
       "step": "HH-HL Filter",
-      "rows": 390,
+      "rows": 391,
       "symbols": 1
     },
     {
@@ -36,20 +36,20 @@
   "results": [
     {
       "symbol": "ENGINERSIN",
-      "date": "2026-12-24",
-      "high": 342.8,
-      "low": 321.05,
-      "close": 333.65,
-      "volume": 16018617,
-      "ema50": 299.57873710125017,
-      "ema200": 263.5342524591284,
-      "rsi": 65.98708724155574,
-      "return_1m": 15.669960131738602,
-      "return_3m": 8.964728935336375,
-      "return_6m": 28.2085766984322,
-      "avg_volume_30": 3789767.566666667,
-      "volume_expansion": 4.226807242980697,
-      "momentum": 17.106841386321513,
+      "date": "2026-12-28",
+      "high": 344.75,
+      "low": 330.3,
+      "close": 341.15,
+      "volume": 7714373,
+      "ema50": 301.2089827051227,
+      "ema200": 264.30654845456,
+      "rsi": 68.88938211046603,
+      "return_1m": 17.173278378842525,
+      "return_3m": 15.000842743974374,
+      "return_6m": 34.475146832748614,
+      "avg_volume_30": 3911538.133333333,
+      "volume_expansion": 1.972209585344364,
+      "momentum": 21.724967232060266,
       "momentum_zscore": 0.0,
       "momentum_score": 100.0,
       "momentum_percentile": 100.0,
