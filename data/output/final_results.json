@@ -1,59 +1,37 @@
 {
-  "row_count": 1,
+  "row_count": 0,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 192377,
+      "rows": 192873,
       "symbols": 526
     },
     {
       "step": "Trend Filter",
-      "rows": 48564,
-      "symbols": 127
+      "rows": 45456,
+      "symbols": 119
     },
     {
       "step": "RSI Filter",
-      "rows": 23281,
-      "symbols": 61
+      "rows": 15774,
+      "symbols": 41
     },
     {
       "step": "Volume Filter",
-      "rows": 1504,
-      "symbols": 4
+      "rows": 1022,
+      "symbols": 3
     },
     {
       "step": "HH-HL Filter",
-      "rows": 391,
-      "symbols": 1
+      "rows": 0,
+      "symbols": 0
     },
     {
       "step": "Momentum Ranking",
-      "rows": 1,
-      "symbols": 1
+      "rows": 0,
+      "symbols": 0
     }
   ],
-  "results": [
-    {
-      "symbol": "ENGINERSIN",
-      "date": "2026-12-28",
-      "high": 344.75,
-      "low": 330.3,
-      "close": 341.15,
-      "volume": 7714373,
-      "ema50": 301.2089827051227,
-      "ema200": 264.30654845456,
-      "rsi": 68.88938211046603,
-      "return_1m": 17.173278378842525,
-      "return_3m": 15.000842743974374,
-      "return_6m": 34.475146832748614,
-      "avg_volume_30": 3911538.133333333,
-      "volume_expansion": 1.972209585344364,
-      "momentum": 21.724967232060266,
-      "momentum_zscore": 0.0,
-      "momentum_score": 100.0,
-      "momentum_percentile": 100.0,
-      "rank": 1
-    }
-  ]
+  "results": []
 }
