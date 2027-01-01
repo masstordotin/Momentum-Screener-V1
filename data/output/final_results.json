@@ -1,59 +1,37 @@
 {
-  "row_count": 1,
+  "row_count": 0,
   "generated_by": "momentum_screening_pipeline",
   "diagnostics": [
     {
       "step": "Input",
-      "rows": 193865,
+      "rows": 194361,
       "symbols": 527
     },
     {
       "step": "Trend Filter",
-      "rows": 49626,
-      "symbols": 129
+      "rows": 48563,
+      "symbols": 126
     },
     {
       "step": "RSI Filter",
-      "rows": 23682,
-      "symbols": 62
+      "rows": 22158,
+      "symbols": 58
     },
     {
       "step": "Volume Filter",
-      "rows": 1860,
-      "symbols": 5
+      "rows": 1121,
+      "symbols": 3
     },
     {
       "step": "HH-HL Filter",
-      "rows": 394,
-      "symbols": 1
+      "rows": 0,
+      "symbols": 0
     },
     {
       "step": "Momentum Ranking",
-      "rows": 1,
-      "symbols": 1
+      "rows": 0,
+      "symbols": 0
     }
   ],
-  "results": [
-    {
-      "symbol": "JYOTICNC",
-      "date": "2026-12-31",
-      "high": 1236.5,
-      "low": 1188.1,
-      "close": 1229.8,
-      "volume": 962871,
-      "ema50": 1105.1243819285858,
-      "ema200": 971.8551003373278,
-      "rsi": 65.98735793912994,
-      "return_1m": 8.572437538624511,
-      "return_3m": 16.095534787123576,
-      "return_6m": 58.6633982711908,
-      "avg_volume_30": 546398.7,
-      "volume_expansion": 1.7622131970665378,
-      "momentum": 30.008507252338298,
-      "momentum_zscore": 0.0,
-      "momentum_score": 100.0,
-      "momentum_percentile": 100.0,
-      "rank": 1
-    }
-  ]
+  "results": []
 }
